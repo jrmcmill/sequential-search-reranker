@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sequential-search-reranker"
+version = "0.1.0"
+description = "Personalized search re-ranking with HSTU on Amazon ESCI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "datasets>=3.0",
+  "scikit-learn>=1.3",
+  "torch>=2.2",
+  "tqdm>=4.66",
+  "rank-bm25>=0.2.2",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+include = ["src*"]
